@@ -1,0 +1,11 @@
+{
+  "sender_email": "campaigns@yourcompany.com",
+  "sender_name": "Your Company",
+  "sender_phone": "+1-555-0100",
+  "smtp": {
+    "host": "smtp.yourprovider.com",
+    "port": 587,
+    "username": "smtp-username",
+    "password": "smtp-password"
+  }
+}

@@ -1,0 +1,1256 @@
+{
+  "product": {
+    "name": "Marketing Platform",
+    "brand": "Freeschema",
+    "category": "SaaS - Marketing Automation & Management",
+    "type": "Software as a Service",
+    "website": "https://marketing.freeschema.com",
+    "industry_landing_pages": [
+      {
+        "industries": ["jewellery", "jewelry", "jewelers", "jewellers", "ornaments", "gold shop", "goldsmith", "jewellery shop", "jewelry store"],
+        "url": "https://marketing.freeschema.com/for-jewellers"
+      }
+    ],
+    "tagline": "All-in-one marketing platform to manage contacts, campaigns, content, and customer communication",
+    "primary_platform": "Web (SaaS) - Client Dashboard + Super Admin Dashboard",
+    "short_description": "An all-in-one marketing platform that helps businesses manage contacts, run email and SMS campaigns, create content, communicate with customers, and analyze performance.",
+    "long_description": "Businesses can either manage marketing activities themselves (Free Trial or self-service on paid plans) or subscribe to a managed package where the super admin team runs marketing on their behalf. The platform covers contact management, email and SMS campaigns, content/blog creation, a unified inbox, analytics, and subscription management, all within a single shared workspace between the client and the super admin team.",
+    "purpose": [
+      "Give businesses one place to manage contacts, campaigns, content, and customer conversations.",
+      "Let businesses choose their level of involvement - fully self-service or fully/partially managed.",
+      "Provide a shared workspace model where Super Admin work and client work are always in sync.",
+      "Make marketing performance (email, SMS, content, website) measurable through analytics."
+    ],
+    "problem_statement": [
+      "Marketing tools are fragmented across separate apps for email, SMS, content, and inbox/social messaging.",
+      "No easy way to hand off marketing execution to outside help without losing visibility.",
+      "Limited time, budget, or expertise to run campaigns, write content, and track performance consistently.",
+      "Difficulty tying together contacts, campaigns, and analytics into one coherent view."
+    ],
+    "solution": [
+      "Unified contact and audience management (contacts, groups, segments, import/export)",
+      "Multi-channel campaigns (Email - Regular / A/B / Drip, and SMS)",
+      "Content creation (blogs, articles, social posts)",
+      "Unified inbox across Email, Instagram, and Facebook",
+      "Analytics across email, article/content, and (Premium) website performance",
+      "Managed-services option where a Super Admin team executes marketing on the client's behalf, reflected instantly in the client's dashboard",
+      "Subscription & billing management with self-serve upgrades/downgrades"
+    ],
+    "target_audience": [
+      "Small and medium businesses managing their own marketing",
+      "Businesses wanting a fully or partially managed marketing service",
+      "Teams needing unified contact, email, SMS, and content management",
+      "Industry-specific buyers reached via targeted solution pages (e.g., Marketing for Jewelers)"
+    ],
+    "primary_goals": [
+      "Minimize the time it takes a business to launch its first campaign",
+      "Centralize contacts, campaigns, content, and conversations in one workspace",
+      "Make the trade-off between self-service and managed service transparent and easy to change at any time",
+      "Keep client and Super Admin views perfectly synchronized in real time",
+      "Surface performance data (email, content, website) in a way that supports decision-making"
+    ]
+  },
+  "product_vision": {
+    "vision_statement": "Give every business - regardless of marketing expertise or team size - a single workspace to run, or hand off, all of their marketing: contacts, campaigns, content, conversations, and performance, in one continuously synchronized place.",
+    "why_users_would_use_it": [
+      "To consolidate marketing tools (contacts, email, SMS, content, inbox, analytics) into one subscription",
+      "To start free and scale up - a no-cost trial with full core functionality before committing to a paid plan",
+      "To offload execution to a managed team (Starter/Premium) without losing self-service control",
+      "To see performance clearly through campaign and content analytics",
+      "To trust the shared workspace - nothing a Super Admin does happens behind the scenes; it always appears in the client's own dashboard"
+    ],
+    "intended_experience": [
+      "Gets a new business from signup to a usable workspace with minimal setup friction",
+      "Clearly separates what the user can do themselves from what the managed team will do for them",
+      "Keeps navigation consistent between the self-service dashboard and the Super Admin's view of that same client",
+      "Scales gracefully as a business grows from Free Trial to Starter to Premium"
+    ]
+  },
+  "user_types": [
+    {
+      "id": "free_trial_user",
+      "name": "Free Trial User",
+      "price": "$0",
+      "description": "Can access all core features of the platform and perform all marketing activities themselves. There is no super admin support during the free trial period.",
+      "signup_flow": [
+        "Homepage",
+        "Solutions",
+        "Industry Solutions",
+        "Marketing for Jewelers",
+        "Benefits",
+        "Free Trial",
+        "Sign Up",
+        "Email Verification"
+      ],
+      "onboarding": {
+        "company_details_wizard": [
+          "Company Name",
+          "Industry",
+          "Team Size",
+          "Website",
+          "Business Goals",
+          "Skip any step (optional)"
+        ],
+        "dashboard_onboarding": [
+          "Upload Contacts",
+          "Set Up SMTP",
+          "Skip (optional)"
+        ]
+      },
+      "journey": [
+        "Discover - Homepage -> Solutions -> Industry Solutions -> Benefits -> Free Trial",
+        "Sign Up -> Email Verification",
+        "Company Details Wizard (each step optional/skippable)",
+        "Dashboard Onboarding - Upload Contacts, Set Up SMTP (optional/skippable)",
+        "Self-Manage Marketing - contacts, segments/groups, email/SMS campaigns, blogs/content, templates, inbox, analytics",
+        "Monitor Subscription - view current plan, trial expiration date, Starter/Premium details; upgrade at any time"
+      ],
+      "capabilities": [
+        "Manage contacts",
+        "Import contacts",
+        "Create segments and groups",
+        "Create and send campaigns",
+        "Create blogs and content",
+        "Use pre-built email templates",
+        "Create custom email templates",
+        "Use the inbox",
+        "View analytics and reports",
+        "Set up SMTP",
+        "Access support and help center",
+        "View available pricing plans",
+        "Upgrade to Starter or Premium plans",
+        "View subscription details and trial status"
+      ],
+      "subscription_section_shows": [
+        "Current plan (Free Trial)",
+        "Trial expiration date",
+        "Starter plan details",
+        "Premium plan details",
+        "Upgrade options",
+        "Billing history (if applicable)"
+      ],
+      "notes": [
+        "Free-trial users manage all marketing activities themselves.",
+        "No super admin support during the free-trial period.",
+        "Responsible for: contact management, segment creation, campaign creation, content creation, email scheduling, and analytics tracking."
+      ]
+    },
+    {
+      "id": "paid_user",
+      "name": "Paid User (Starter / Premium)",
+      "description": "Has access to all core (free-trial) features and additionally receives marketing assistance from the super-admin team, while retaining the ability to manage marketing manually themselves. UI/UX flow is the same as the free trial dashboard.",
+      "journey": [
+        "Upgrade - from Subscription & Billing, select Starter or Premium",
+        "Continue Self-Service (optional) - keep managing contacts, campaigns, and content manually",
+        "Receive Managed Services - Super Admin creates/manages campaigns, writes content, builds templates, executes and optimizes marketing, monitors/reports performance per plan",
+        "See Everything in One Place - Super Admin actions auto-reflect in the user's own dashboard",
+        "Manage Billing - view subscription status, renewal date, payment/pricing history; upgrade or downgrade at any time"
+      ],
+      "capabilities": [
+        "All free-trial features",
+        "Manage contacts",
+        "Import contacts",
+        "Create segments and groups",
+        "Create campaigns manually",
+        "Create and manage content manually",
+        "Use pre-built email templates",
+        "Create custom email templates",
+        "Use the inbox",
+        "View analytics and reports",
+        "Access support and help center",
+        "Set up SMTP",
+        "View subscription details",
+        "View pricing history",
+        "Upgrade or downgrade plans"
+      ],
+      "managed_services_by_super_admin": [
+        "Campaign creation and management",
+        "Blog writing and content creation",
+        "Email template creation",
+        "Marketing execution",
+        "Performance optimization",
+        "Campaign monitoring and reporting"
+      ],
+      "subscription_section_shows": [
+        "Current plan (Starter or Premium)",
+        "Subscription status",
+        "Renewal date",
+        "Payment history",
+        "Pricing history",
+        "Upgrade options",
+        "Downgrade options",
+        "Billing information"
+      ],
+      "notes": [
+        "Paid users can still perform all marketing activities manually.",
+        "The super-admin team can also manage marketing activities on their behalf.",
+        "Super admin becomes involved only after upgrading to Starter or Premium.",
+        "All changes made by the super admin are automatically reflected in the user's dashboard."
+      ]
+    },
+    {
+      "id": "super_admin",
+      "name": "Super Admin",
+      "description": "Manages all client companies, marketing activities, subscriptions, and plan configurations. Access and management scope depends on the services included in the client's subscription plan. Shares the same workspace as the client.",
+      "journey": [
+        "Open a Client's Dashboard - search/filter clients in User Management, open a specific company's workspace",
+        "Perform Included Marketing Activities - only activities included in that client's subscription plan",
+        "Save Changes - changes are saved directly into the client's workspace",
+        "Auto-Sync - changes automatically appear in the client's own dashboard, no separate approval step",
+        "Manage Cross-Client Operations - view all clients, manage subscriptions/plan limits, monitor analytics across clients, handle support requests"
+      ],
+      "user_flow": [
+        "Open [Client] Company's Dashboard",
+        "Perform marketing activities included in the client's subscription plan",
+        "Save Changes",
+        "Changes automatically appear in the client's dashboard"
+      ],
+      "capabilities": [
+        "View all registered users (client companies)",
+        "Search and filter users",
+        "Open client dashboards",
+        "Manage contacts",
+        "Create segments and groups",
+        "Create campaigns for clients",
+        "Edit campaigns",
+        "Delete campaigns",
+        "Write blogs and content",
+        "Create and manage email templates",
+        "Access the inbox",
+        "Monitor analytics and reports",
+        "Manage subscriptions",
+        "Configure plan limits",
+        "View billing details",
+        "Access support requests"
+      ],
+      "notes": [
+        "Can perform all marketing activities defined in the purchased plan.",
+        "Shares the same workspace as the client.",
+        "Any campaign, template, blog, contact, or content created is auto-reflected in the client's dashboard.",
+        "Feature availability depends on limits defined in the client's subscription plan."
+      ]
+    }
+  ],
+  "core_features": [
+    {
+      "name": "Contact Management",
+      "description": "Manage, import/export, segment, and group contacts."
+    },
+    {
+      "name": "Inbox",
+      "description": "Unified inbox for Email, Instagram, and Facebook conversations."
+    },
+    {
+      "name": "Email Campaigns",
+      "description": "Create and send campaigns.",
+      "types": [
+        "Regular Campaign",
+        "A/B Campaign",
+        "Drip Campaign (Premium plan only)"
+      ],
+      "rollout_status": {
+        "Regular Campaign": "Functional - current build priority",
+        "A/B Campaign": "Planned - not yet functional",
+        "Drip Campaign": "Planned - not yet functional"
+      },
+      "notes": "Email campaign sub-types are being delivered one at a time; only functionally complete sub-types should be presented as available. See the 'campaign_details' section for the full rollout plan and the Regular Campaign email template specification."
+    },
+    {
+      "name": "Email Templates",
+      "description": "Pre-built and custom email templates; expanded premium library on Premium plan."
+    },
+    {
+      "name": "SMS Campaigns",
+      "description": "Create, schedule, and analyze SMS campaigns.",
+      "status": "Not functional yet",
+      "notes": "SMS is a supported campaign type in the product design but is not currently functional; it will be enabled in a later development phase. See 'campaign_details.campaign_types.sms'."
+    },
+    {
+      "name": "Content Management",
+      "description": "Create, edit, and delete articles, blogs, and social posts."
+    },
+    {
+      "name": "Analytics",
+      "description": "Email analytics (opens, clicks, deliveries, bounces) and article analytics."
+    },
+    {
+      "name": "SMTP Configuration",
+      "description": "Users can set up their own SMTP for sending email."
+    },
+    {
+      "name": "Contact Import & Export",
+      "description": "Bulk import and export of contact data."
+    },
+    {
+      "name": "Subscription & Billing Management",
+      "description": "View/upgrade/downgrade plans, payment history, and billing information."
+    },
+    {
+      "name": "Support & Help Center",
+      "description": "Contact support and report issues."
+    },
+    {
+      "name": "AI Assistant",
+      "description": "AI-powered assistant with email support (Starter and Premium)."
+    },
+    {
+      "name": "AI-Powered Content Editing",
+      "description": "Rewrite, rephrase, and adjust tone of content (Premium only)."
+    },
+    {
+      "name": "Lead Generation",
+      "description": "Custom lead generation (Starter); enhanced custom lead generation (Premium)."
+    },
+    {
+      "name": "Business Website",
+      "description": "One-page business website with website performance analytics (Premium only)."
+    }
+  ],
+  "campaign_details": {
+    "description": "Specification for campaign types and, for the type currently being built, the content-generation rules the campaign agent uses to auto-draft outreach emails from a contact's research/planning report.",
+    "rollout_approach": [
+      "Campaign types and sub-types are delivered one at a time, fully functional, before the next one is started.",
+      "Only functionally complete campaign types/sub-types are exposed to users; everything else stays documented for the roadmap and must not be presented as available.",
+      "Regular Email Campaign is the first sub-type being built, since it's the first touchpoint used to approach and reach out to contacts."
+    ],
+    "campaign_types": {
+      "email": {
+        "status": "functional (Regular sub-type in progress; other sub-types planned)",
+        "description": "Primary outreach channel, built sub-type by sub-type. Regular Campaign is first; A/B and Drip follow later."
+      },
+      "sms": {
+        "status": "not_functional",
+        "planned": true,
+        "description": "Defined in the product design (campaign list, create, scheduling, analytics) but not currently functional. Do not present SMS as available until it is built and enabled."
+      }
+    },
+    "email_campaign_types": [
+      {
+        "id": "regular_campaign",
+        "name": "Regular Campaign",
+        "status": "in_progress - current build priority",
+        "priority": 1,
+        "description": "A single, one-off email sent to a contact or audience. First email sub-type being built, since it's the first email campaign used to approach contacts.",
+        "role": "Primary outreach / first-contact email."
+      },
+      {
+        "id": "ab_campaign",
+        "name": "A/B Campaign",
+        "status": "planned - not yet started",
+        "priority": 2,
+        "description": "Sends two subject-line/body variants to a split audience to test performance before a full send. To be added once Regular Campaign is complete and stable."
+      },
+      {
+        "id": "drip_campaign",
+        "name": "Drip Campaign",
+        "status": "planned - not yet started",
+        "priority": 3,
+        "plan_availability": "Premium only",
+        "description": "A scheduled, multi-step sequence of emails triggered over time. To be added after A/B Campaign."
+      }
+    ],
+    "regular_campaign_email_template": {
+      "description": "Content specification for the Regular Campaign's email template. The campaign agent generates this automatically, per contact/audience, from the research/planning report - so the wording must stay general enough to apply across the whole segment while still feeling relevant.",
+      "generation_source": "Campaign agent output, generated from the research/planning report produced for the searched contact(s).",
+      "subject_line": {
+        "guidance": "Short, benefit- or curiosity-led, written like a peer reaching out - not a mass-blast marketing subject. Avoid spammy phrasing (ALL CAPS, excessive '!', '$', 'Free!!!'). Must reference the product by its exact name via the {{product_name}} placeholder (never write out or guess the product's name directly, and never reference a specific company/contact - this one subject goes to the whole audience group).",
+        "fallback_subject_hints": [
+          "Here is your marketing platform",
+          "Let's collab together through Marketing Platform",
+          "A simpler way to manage your contacts & campaigns",
+          "Quick idea for re-engaging your past customers",
+          "Saw a gap we might be able to help close",
+          "One platform for your contacts, campaigns & content",
+          "Worth a 10-minute chat about your marketing?",
+          "A faster way to reach your customers"
+        ],
+        "usage_notes": [
+          "These are fallback/hint subjects, not a fixed list - the campaign agent should generate a subject in this same style and tone from the research/planning report, using these as reference points.",
+          "The agent may add or recommend other subjects that follow the same outreach tone, as long as they stay general enough for a Regular (single-template) send.",
+          "The subject should set up, not give away, the value described in the body."
+        ]
+      },
+      "email_body": {
+        "guidance": [
+          "Base the body on the research/planning report generated for the searched contact(s).",
+          "Focus on general pain points that match the services we deliver - broad enough to still feel relevant across the whole segment, since one template is reused for the entire campaign.",
+          "Include the landing page URL and write the surrounding copy so the reader wants to click, reply, connect, or chat with us.",
+          "Show the bigger picture: how our solution meets the requirements/pain points they're likely facing, not just a feature list.",
+          "Keep it short and sweet - a busy prospect should be able to read it in under 30 seconds.",
+          "Never mention anything we don't currently deliver (e.g., SMS campaigns, A/B campaigns, or Drip campaigns, while these remain non-functional/unbuilt)."
+        ],
+        "structure": [
+          {
+            "part": "Greeting",
+            "purpose": "Exactly \"Dear {{first_name}} {{last_name}},\" - these two tokens are filled in per-recipient by the sending platform's own audience merge, not by the campaign agent, since one email goes to a whole audience group."
+          },
+          {
+            "part": "Opening line",
+            "purpose": "Brief and human, referencing the segment/industry in a general way pulled from the research report - no generic 'Dear Sir/Madam', and never a specific company name (this one body goes to the whole audience group)."
+          },
+          {
+            "part": "Pain point",
+            "purpose": "Name a general, believable pain point the segment likely has, matched to what the platform delivers today (e.g., scattered contacts, inconsistent outreach, no way to re-engage past customers)."
+          },
+          {
+            "part": "Bigger picture / value",
+            "purpose": "Show the outcome, not just the tool - what changes for them once this pain point is solved."
+          },
+          {
+            "part": "Call to action",
+            "purpose": "Warm, inviting ask to reply/connect/chat (e.g. \"We'd love to help - ...\"), tied to {{cta}}; include the {{landing_page_url}} link only if one was actually provided - never a hard sell, never an invented URL."
+          },
+          {
+            "part": "Site line",
+            "purpose": "Its own paragraph, always present when {{website_url}} was provided: \"Visit our site for more details: \" followed by the {{website_url}} link - separate from the call-to-action's landing page link, which may be absent."
+          },
+          {
+            "part": "Sign-off",
+            "purpose": "Exactly \"Best Regards,\" then {{sender_title}} on the next line, then {{sender_company}} on the line after - short, no heavy corporate boilerplate."
+          }
+        ],
+        "example_hook_lines": [
+          "Imagine having a centralized system that not only organizes your contacts but also re-engages past customers through automated email campaigns.",
+          "Most teams we talk to are running contacts, outreach, and follow-ups across three or four disconnected tools - and losing leads in the gaps."
+        ],
+        "required_elements": [
+          "General website link ({{website_url}}) in its own closing line, when provided",
+          "One clear, low-pressure call to action (reply / connect / chat)",
+          "At least one general pain point tied to a delivered capability",
+          "A 'bigger picture' outcome statement"
+        ],
+        "content_constraints": [
+          "Do not mention SMS campaigns (not functional yet).",
+          "Do not mention A/B or Drip campaigns (not built yet).",
+          "Do not promise anything outside what the platform currently delivers.",
+          "Warm, genuinely inviting tone that makes the reader want to reply/connect - never cold or transactional, never a hard sell.",
+          "Write as the company ('we'/'our'), never as one person ('I'/'my').",
+          "General enough to work across the whole segment - this one template is reused for the entire campaign send, not personalized line-by-line.",
+          "Never mention a specific company or contact name anywhere in subject or body except via the {{first_name}}/{{last_name}} greeting tokens (per-recipient merge, not written by the agent) - this one email is sent to an entire audience group at once.",
+          "The call-to-action's {{landing_page_url}} link only appears if a URL was actually provided for this contact's industry - never invent or guess one. The site line's {{website_url}} link is separate and should always appear when provided, regardless of whether {{landing_page_url}} was.",
+          "The exact product name may only be inserted via the {{product_name}} placeholder, never typed out directly."
+        ],
+        "placeholders": [
+          "{{first_name}}",
+          "{{last_name}}",
+          "{{product_name}}",
+          "{{landing_page_url}}",
+          "{{website_url}}",
+          "{{sender_title}}",
+          "{{sender_company}}"
+        ]
+      }
+    },
+    "campaign_agent": {
+      "description": "Generates the Regular Campaign's subject line and body automatically, using the research/planning report compiled for the searched contact(s).",
+      "inputs": [
+        "Research/planning report for the searched contact(s) or segment",
+        "Subject line fallback/hint list (see subject_line.fallback_subject_hints)",
+        "Email body content rules (see email_body.guidance and content_constraints)",
+        "List of currently functional platform capabilities, to avoid over-promising"
+      ],
+      "output": "A single reusable Regular Campaign email template (subject + body) suited to the whole segment.",
+      "future_scope": "Once A/B and Drip campaign sub-types are built, extend the agent to generate per-variant subject/body sets (A/B) and multi-step sequences (Drip)."
+    }
+  },
+  "information_architecture": {
+    "marketing_site_discovery": [
+      "Homepage",
+      "Solutions",
+      "Industry Solutions (e.g. Marketing for Jewelers)",
+      "Benefits",
+      "Free Trial CTA"
+    ],
+    "authentication_onboarding": {
+      "sign_up": [],
+      "email_verification": [],
+      "company_details_wizard": [
+        "Company Name",
+        "Industry",
+        "Team Size",
+        "Website",
+        "Business Goals"
+      ],
+      "dashboard_onboarding": [
+        "Upload Contacts",
+        "Set Up SMTP"
+      ]
+    },
+    "client_dashboard": [
+      {
+        "section": "Overview",
+        "items": [
+          "Total Contacts",
+          "Total Campaigns",
+          "Analytics Overview",
+          "Recent Activity",
+          "Quick Actions"
+        ]
+      },
+      {
+        "section": "Inbox",
+        "items": [
+          "Conversations (Email/Instagram/Facebook)",
+          "Search",
+          "Filters",
+          "Message Details"
+        ]
+      },
+      {
+        "section": "Audience",
+        "items": [
+          "Contacts",
+          "Segments",
+          "Import Contacts",
+          "Contact Details"
+        ]
+      },
+      {
+        "section": "Email Campaign",
+        "items": [
+          "Campaign List",
+          "Create Campaign (Regular/A-B/Drip*)",
+          "Email Templates",
+          "Scheduled Emails",
+          "Campaign Details"
+        ]
+      },
+      {
+        "section": "SMS Campaign",
+        "items": [
+          "Campaign List",
+          "Create SMS Campaign",
+          "Scheduled SMS",
+          "Campaign Analytics"
+        ]
+      },
+      {
+        "section": "Content",
+        "items": [
+          "Article List",
+          "Create Article",
+          "Edit Article",
+          "Delete Article"
+        ]
+      },
+      {
+        "section": "Analytics",
+        "items": [
+          "Email Analytics",
+          "Article Analytics"
+        ]
+      },
+      {
+        "section": "Subscription & Billing",
+        "items": [
+          "Current Plan",
+          "Trial Status/Expiration",
+          "Pricing Plans (Starter/Premium)",
+          "Upgrade Plan"
+        ]
+      },
+      {
+        "section": "Support & Help",
+        "items": [
+          "Contact Support",
+          "Report Issue"
+        ]
+      },
+      {
+        "section": "Settings",
+        "items": [
+          "Profile",
+          "SMTP Settings",
+          "Security",
+          "Notifications"
+        ]
+      }
+    ],
+    "super_admin_dashboard": [
+      {
+        "section": "Dashboard Overview",
+        "items": [
+          "Total Clients",
+          "Active Clients",
+          "Total Campaigns",
+          "Total Revenue",
+          "Notifications"
+        ]
+      },
+      {
+        "section": "User Management",
+        "items": [
+          "User List",
+          "User Details",
+          "Search",
+          "Filters"
+        ]
+      },
+      {
+        "section": "Campaign Management",
+        "items": [
+          "Total/Active/Draft/Scheduled Campaigns",
+          "Campaign Details",
+          "Campaign Analytics"
+        ]
+      },
+      {
+        "section": "Core Features (per selected client)",
+        "items": [
+          "Contact Management (Contacts/Groups/Segments)",
+          "Email Campaigns (Regular/A-B/Drip/Templates)",
+          "Content Management (Blogs/Articles/Social Posts)",
+          "Inbox (Conversations/Search/Filters)",
+          "Analytics (Email/Article/Reports)"
+        ]
+      },
+      {
+        "section": "Plan Management",
+        "items": [
+          "Plans List",
+          "Create Plan",
+          "Edit Plan",
+          "Delete Plan"
+        ]
+      }
+    ],
+    "notes": [
+      "Drip Campaign is available on the Premium plan only."
+    ]
+  },
+  "sitemap": {
+    "marketing_site": [
+      "Homepage",
+      "Solutions",
+      "Industry Solutions",
+      "Benefits",
+      "Free Trial"
+    ],
+    "authentication": [
+      "Sign Up",
+      "Email Verification",
+      "Company Details Wizard",
+      "Dashboard Onboarding"
+    ],
+    "client_dashboard_nav": [
+      "Overview",
+      "Inbox",
+      "Audience",
+      "Email Campaign",
+      "SMS Campaign",
+      "Content",
+      "Analytics",
+      "Subscription & Billing",
+      "Support & Help",
+      "Settings"
+    ],
+    "super_admin_dashboard_nav": [
+      "Dashboard Overview",
+      "User Management",
+      "Campaign Management",
+      "Core Features",
+      "Plan Management"
+    ]
+  },
+  "navigation": {
+    "free_trial_and_paid_dashboard": [
+      {
+        "section": "Overview",
+        "items": [
+          "Total Contacts",
+          "Total Campaigns",
+          "Analytics Overview",
+          "Recent Activity",
+          "Quick Actions"
+        ]
+      },
+      {
+        "section": "Inbox",
+        "items": [
+          "Conversations",
+          "Search",
+          "Filters",
+          "Message Details"
+        ]
+      },
+      {
+        "section": "Audience",
+        "items": [
+          "Contacts",
+          "Segments",
+          "Import Contacts",
+          "Contact Details"
+        ]
+      },
+      {
+        "section": "Email Campaign",
+        "items": [
+          "Campaign List",
+          "Create Campaign",
+          "Email Templates",
+          "Scheduled Emails",
+          "Campaign Details"
+        ]
+      },
+      {
+        "section": "SMS Campaign",
+        "items": [
+          "Campaign List",
+          "Create SMS Campaign",
+          "Scheduled SMS",
+          "Campaign Analytics"
+        ]
+      },
+      {
+        "section": "Content",
+        "items": [
+          "Article List",
+          "Create Article",
+          "Edit Article",
+          "Delete Article"
+        ]
+      },
+      {
+        "section": "Analytics",
+        "items": [
+          "Email Analytics",
+          "Article Analytics"
+        ]
+      },
+      {
+        "section": "Subscription & Billing",
+        "items": [
+          "Current Plan",
+          "Trial Status",
+          "Trial Expiration Date",
+          "Pricing Plans",
+          "Starter Plan",
+          "Premium Plan",
+          "Upgrade Plan"
+        ]
+      },
+      {
+        "section": "Support & Help",
+        "items": [
+          "Contact Support",
+          "Report Issue"
+        ]
+      },
+      {
+        "section": "Settings",
+        "items": [
+          "Profile",
+          "SMTP Settings",
+          "Security",
+          "Notifications"
+        ]
+      }
+    ],
+    "super_admin_dashboard": [
+      {
+        "section": "Dashboard Overview",
+        "items": [
+          "Total Clients",
+          "Active Clients",
+          "Total Campaigns",
+          "Total Revenue",
+          "Notifications"
+        ]
+      },
+      {
+        "section": "User Management",
+        "items": [
+          "User List",
+          "User Details",
+          "Search",
+          "Filters"
+        ]
+      },
+      {
+        "section": "Campaign Management",
+        "fields": [
+          "Campaign ID",
+          "Campaign Name",
+          "Campaign Type",
+          "Status",
+          "Created By",
+          "Created Date",
+          "Scheduled Date",
+          "Total Recipients",
+          "Open Rate",
+          "Click Rate",
+          "Actions"
+        ],
+        "actions": [
+          "View",
+          "Edit",
+          "Duplicate",
+          "Delete"
+        ],
+        "views": [
+          "Total Campaigns",
+          "Active Campaigns",
+          "Draft Campaigns",
+          "Scheduled Campaigns",
+          "Campaign Details",
+          "Campaign Analytics"
+        ]
+      },
+      {
+        "section": "Core Features",
+        "subsections": {
+          "Contact Management": [
+            "Contacts",
+            "Groups",
+            "Segments"
+          ],
+          "Email Campaigns": [
+            "Regular Campaign",
+            "A/B Campaign",
+            "Drip Campaign",
+            "Email Templates"
+          ],
+          "Content Management": [
+            "Blogs",
+            "Articles",
+            "Social Posts"
+          ],
+          "Inbox": [
+            "Conversations",
+            "Search",
+            "Filters"
+          ],
+          "Analytics": [
+            "Email Analytics",
+            "Article Analytics",
+            "Reports"
+          ]
+        }
+      },
+      {
+        "section": "Plan Management",
+        "items": [
+          "Plans List",
+          "Create Plan",
+          "Edit Plan",
+          "Delete Plan"
+        ],
+        "plan_configuration_fields": [
+          "Plan ID",
+          "Plan Name",
+          "Price",
+          "Billing Cycle",
+          "Features Limit (Key/Value)",
+          "Status"
+        ]
+      }
+    ]
+  },
+  "user_flows": [
+    {
+      "id": "signup_onboarding_flow",
+      "name": "Signup & Onboarding Flow (Free Trial)",
+      "purpose": "Convert a visitor into an active Free Trial user with a usable, minimally-configured workspace.",
+      "steps": [
+        "Homepage",
+        "Solutions -> Industry Solutions -> Benefits",
+        "Free Trial CTA",
+        "Sign Up",
+        "Email Verification",
+        "Company Details Wizard (skippable)",
+        "Dashboard Onboarding (skippable)",
+        "Client Dashboard (Overview)"
+      ],
+      "decision_points": [
+        "Complete wizard steps vs. skip",
+        "Upload contacts now vs. later",
+        "Set up SMTP now vs. use default sending later"
+      ],
+      "edge_cases": [
+        "Email verification link expired/invalid",
+        "Contact import file malformed or too large",
+        "SMTP credentials invalid",
+        "Network failure during signup"
+      ],
+      "ux_notes": [
+        "Every onboarding step must be safely skippable - the trial should be fully usable with zero setup.",
+        "Clearly communicate that no Super Admin support exists during the trial.",
+        "Show trial expiration prominently once onboarding completes."
+      ]
+    },
+    {
+      "id": "campaign_creation_flow",
+      "name": "Campaign Creation Flow (Self-Service)",
+      "purpose": "Let a Free Trial or Paid user build and send an Email or SMS campaign themselves.",
+      "steps": [
+        "Email Campaign / SMS Campaign",
+        "Create Campaign",
+        "Select type (Regular / A-B / Drip*)",
+        "Select or create template",
+        "Select audience (segment/group)",
+        "Compose content",
+        "Schedule or send now",
+        "Campaign created",
+        "Campaign list / scheduled",
+        "Campaign analytics"
+      ],
+      "decision_points": [
+        "Campaign type selection (plan-gated for Drip)",
+        "Template: pre-built vs. custom",
+        "Audience: segment vs. group vs. full contact list",
+        "Send now vs. schedule"
+      ],
+      "edge_cases": [
+        "No SMTP configured when attempting to send email",
+        "Empty or invalid audience selection",
+        "Scheduled time in the past or invalid",
+        "Drip Campaign selected on a non-Premium plan"
+      ],
+      "ux_notes": [
+        "Gate Drip Campaign clearly with an upgrade prompt rather than hiding it silently.",
+        "Surface template preview before send.",
+        "Show clear scheduled vs. sent vs. draft status in the Campaign List."
+      ],
+      "notes": [
+        "Drip Campaign available on Premium plan only."
+      ]
+    },
+    {
+      "id": "subscription_upgrade_flow",
+      "name": "Subscription & Plan Upgrade Flow",
+      "purpose": "Let a Free Trial or Paid user understand plan value and change plans.",
+      "steps": [
+        "Subscription & Billing",
+        "View current plan (Free Trial/Starter/Premium)",
+        "View trial status & expiration / Compare plans / View billing history",
+        "Select plan to upgrade or downgrade",
+        "Confirm & pay",
+        "Plan updated / active",
+        "Managed services (if any) become available"
+      ],
+      "decision_points": [
+        "Upgrade now vs. continue on current plan",
+        "Starter vs. Premium",
+        "Upgrade vs. downgrade (paid users only)"
+      ],
+      "edge_cases": [
+        "Payment failure",
+        "Trial expires before upgrade decision is made",
+        "Downgrade when usage exceeds the lower plan's limits"
+      ],
+      "ux_notes": [
+        "Make the self-service vs. managed-service difference unambiguous on the plan comparison.",
+        "Always show trial expiration date once inside the trial period.",
+        "Confirm plan changes with a clear success state and updated Overview."
+      ]
+    },
+    {
+      "id": "super_admin_sync_flow",
+      "name": "Super Admin - Client Management & Sync Flow",
+      "purpose": "Let the Super Admin perform marketing work on behalf of a client, with results instantly visible to that client.",
+      "steps": [
+        "Super Admin Dashboard",
+        "User Management",
+        "Search / filter clients",
+        "Open [Client]'s Dashboard",
+        "Perform activity (Contacts/Segments, Email/SMS Campaigns, Content/Blogs, Inbox, Plan & Subscription) within plan limits",
+        "Save changes",
+        "Change auto-reflects in client's own dashboard",
+        "Client sees update labeled 'Created by Super Admin'"
+      ],
+      "decision_points": [
+        "Which client to open (search/filter)",
+        "Which activity to perform, constrained by that client's plan",
+        "Edit existing client-created item vs. create new"
+      ],
+      "edge_cases": [
+        "Attempting an activity beyond the client's plan limits",
+        "Client and Super Admin editing the same item concurrently",
+        "Client downgrades mid-cycle while Super Admin work is in progress"
+      ],
+      "ux_notes": [
+        "Always label the source of an activity (Created by Super Admin vs. Created by User) in Recent Activity.",
+        "Keep Super Admin's view of a client's workspace structurally identical to the client's own dashboard.",
+        "Enforce plan limits at the point of action, not silently after the fact."
+      ]
+    },
+    {
+      "id": "support_flow",
+      "name": "Support Flow",
+      "purpose": "Let a user get help without leaving the workspace.",
+      "steps": [
+        "Support & Help",
+        "Contact Support / Report Issue / AI Assistant*",
+        "Submit request or report / Get instant answer",
+        "Confirmation / ticket created"
+      ],
+      "edge_cases": [
+        "Free Trial user attempts to reach AI Assistant / email support (Starter/Premium only)",
+        "Support submission fails due to network issues"
+      ],
+      "ux_notes": [
+        "Clearly indicate which support channels are trial-accessible vs. paid-plan-only."
+      ],
+      "notes": [
+        "AI Assistant and email support available on Starter and Premium plans."
+      ]
+    }
+  ],
+  "super_admin_user_sync": {
+    "description": "Any action performed by the super admin is automatically reflected in the respective client's dashboard in real time. This keeps both parties viewing the same data.",
+    "examples": [
+      {
+        "action": "Campaign created by super admin",
+        "result": "Appears in the user's campaign list"
+      },
+      {
+        "action": "Blog written by super admin",
+        "result": "Appears in the user's content section"
+      },
+      {
+        "action": "Email template created by super admin",
+        "result": "Appears in the user's templates section"
+      },
+      {
+        "action": "Contact updates made by super admin",
+        "result": "Appear in the user's contacts"
+      },
+      {
+        "action": "Segment changes made by super admin",
+        "result": "Appear in the user's segments"
+      },
+      {
+        "action": "Subscription updates",
+        "result": "Reflected on the user's subscription page"
+      }
+    ],
+    "activity_source_examples": [
+      {
+        "activity": "Valentine's Campaign",
+        "source": "Created by Super Admin"
+      },
+      {
+        "activity": "Welcome Email Template",
+        "source": "Created by Super Admin"
+      },
+      {
+        "activity": "Newsletter Campaign",
+        "source": "Created by User"
+      },
+      {
+        "activity": "Summer Blog",
+        "source": "Created by Super Admin"
+      }
+    ]
+  },
+  "functional_requirements": {
+    "authentication_onboarding": [
+      "Support marketing-site -> sign-up -> email-verification -> dashboard routing.",
+      "Provide a skippable Company Details Wizard (Company Name, Industry, Team Size, Website, Business Goals).",
+      "Provide skippable Dashboard Onboarding (Upload Contacts, Set Up SMTP)."
+    ],
+    "audience_contact_management": [
+      "Support create/view/edit contacts, groups, and segments.",
+      "Support bulk import and export of contacts.",
+      "Provide contact detail views."
+    ],
+    "email_campaigns": [
+      "Support Regular and A/B campaigns for all paid tiers and trial; Drip Campaigns gated to Premium.",
+      "Support pre-built and custom email templates; expand template library on Premium.",
+      "Support campaign scheduling and a scheduled-emails view.",
+      "Provide campaign detail and campaign analytics (opens, clicks, deliveries, bounces)."
+    ],
+    "sms_campaigns": [
+      "Support campaign creation, scheduling, and SMS-specific analytics."
+    ],
+    "content_management": [
+      "Support create/edit/delete of articles, blogs, and social posts.",
+      "Provide AI-powered content editing (rewrite, rephrase, tone adjustment) on Premium only.",
+      "Provide article-level analytics."
+    ],
+    "inbox": [
+      "Unify Email, Instagram, and Facebook conversations in one inbox.",
+      "Support search and filtering of conversations.",
+      "Provide message detail views."
+    ],
+    "analytics": [
+      "Provide email analytics and article analytics for all tiers.",
+      "Provide website performance analytics for Premium (tied to the one-page Business Website)."
+    ],
+    "smtp_configuration": [
+      "Allow users to configure their own SMTP for outbound email sending."
+    ],
+    "subscription_billing": [
+      "Display current plan, trial status/expiration, and available upgrade plans.",
+      "Support upgrade at any time (Free Trial to Starter/Premium).",
+      "Support upgrade/downgrade for paid users, with payment and pricing history."
+    ],
+    "support": [
+      "Provide Contact Support and Report Issue channels for all tiers.",
+      "Provide AI Assistant and email support for Starter and Premium only."
+    ],
+    "super_admin_user_management": [
+      "List and search/filter all registered client companies.",
+      "Open a given client's dashboard in the Super Admin context."
+    ],
+    "super_admin_campaign_management": [
+      "Provide a cross-client campaign table with fields: Campaign ID, Campaign Name, Campaign Type, Status, Created By, Created Date, Scheduled Date, Total Recipients, Open Rate, Click Rate, Actions.",
+      "Support View / Edit / Duplicate / Delete actions on campaigns.",
+      "Provide Total / Active / Draft / Scheduled campaign views plus Campaign Details and Campaign Analytics."
+    ],
+    "super_admin_plan_management": [
+      "Support Plans List, Create Plan, Edit Plan, Delete Plan.",
+      "Support plan configuration fields: Plan ID, Plan Name, Price, Billing Cycle, Features Limit (key/value), Status."
+    ],
+    "real_time_sync": [
+      "Any Super Admin action (campaign, blog, template, contact/segment change, subscription update) must be automatically and immediately reflected in the corresponding client's dashboard.",
+      "Recent Activity must indicate the source of each item (Created by User vs. Created by Super Admin)."
+    ]
+  },
+  "non_functional_requirements": [
+    {
+      "category": "Performance",
+      "requirement": "Fast dashboard load; responsive campaign builder and inbox; efficient bulk contact import/export."
+    },
+    {
+      "category": "Security",
+      "requirement": "Secure authentication, encrypted data transport, and safe storage of SMTP credentials."
+    },
+    {
+      "category": "Privacy",
+      "requirement": "Contact data isolated per client workspace; Super Admin access scoped to the plan-defined activities for that client only."
+    },
+    {
+      "category": "Accessibility",
+      "requirement": "Readable typography, sufficient contrast, and accessible touch/click targets across both dashboards."
+    },
+    {
+      "category": "Consistency",
+      "requirement": "The Super Admin's view of a client's workspace should mirror the client's own dashboard structure."
+    },
+    {
+      "category": "Reliability",
+      "requirement": "Real-time (or near-real-time) sync between Super Admin actions and the client's dashboard; robust retry for email/SMS sending and imports."
+    },
+    {
+      "category": "Scalability",
+      "requirement": "Support a growing number of client companies, contacts, campaigns, and concurrent Super Admin sessions."
+    },
+    {
+      "category": "Compatibility",
+      "requirement": "Support current major desktop and mobile browsers for the web dashboard."
+    }
+  ],
+  "edge_cases_global": [
+    "No internet connection during campaign send, import, or sync",
+    "Trial expires with campaigns in draft or scheduled state",
+    "SMTP not configured or invalid when a send is attempted",
+    "Contact import file malformed, oversized, or containing duplicate/invalid records",
+    "Plan-gated feature accessed on an ineligible plan (Drip Campaign, Business Website, AI-Powered Content Editing on non-Premium)",
+    "Super Admin action exceeds the client's plan-defined limits",
+    "Payment failure during upgrade/downgrade",
+    "Concurrent edits to the same campaign/contact/segment by the client and a Super Admin",
+    "Support/AI Assistant access attempted by a Free Trial user (paid-tier only feature)"
+  ],
+  "design_principles": [
+    "Shared-workspace transparency: the client should never be surprised by something a Super Admin did - every action is visible and attributed.",
+    "Progressive access by tier: Free Trial unlocks the full self-service toolkit; Starter and Premium layer on managed services and advanced tools without changing the core UI.",
+    "Consistency across roles: client dashboard and Super Admin's client view share the same information architecture.",
+    "Minimal onboarding friction: every setup step (company details, contacts, SMTP) is skippable so the trial is usable immediately.",
+    "Clear plan gating: premium-only features (Drip Campaigns, AI-Powered Content Editing, Business Website) are visible but clearly marked, not hidden.",
+    "Actionable analytics: email, content, and website metrics are presented in context, next to the item they measure."
+  ],
+  "pricing": {
+    "currency": "USD",
+    "billing_cycle": "monthly",
+    "plans": [
+      {
+        "id": "free_trial",
+        "name": "Free Trial",
+        "price": "$0",
+        "description": "Full access to core platform features with no super admin support; users self-manage all marketing activities during the trial period."
+      },
+      {
+        "id": "starter",
+        "name": "Starter",
+        "original_price": "$129/month",
+        "discount": "39% OFF (Founding Offer)",
+        "price": "$79/month",
+        "description": "Full access to core features.",
+        "platform_features": [
+          "Unlimited contacts",
+          "Unlimited self-service email campaigns (Regular, A/B testing)",
+          "Unified inbox for Email, Instagram & Facebook",
+          "Email performance analytics (opens, clicks, deliveries, bounces & more)",
+          "AI Assistant and email support",
+          "Custom lead generation",
+          "Access to premium email templates"
+        ],
+        "managed_by_our_team": [
+          "2 professionally managed email campaigns per month",
+          "2 SEO-optimized blog articles per month"
+        ]
+      },
+      {
+        "id": "premium",
+        "name": "Premium",
+        "original_price": "$299/month",
+        "discount": "33% OFF (Founding Offer)",
+        "price": "$199/month",
+        "description": "Everything in Starter, plus advanced tools and more hands-on marketing support.",
+        "platform_features": [
+          "One-page business website",
+          "Website performance analytics",
+          "All types of email campaigns (Regular, A/B Testing, Drip)",
+          "Enhanced custom lead generation",
+          "Expanded premium email template library",
+          "AI-powered content editing (rewrite, rephrase, adjust tone & more)"
+        ],
+        "managed_by_our_team": [
+          "4 professionally managed email campaigns per month",
+          "10 SEO-optimized blog articles per month",
+          "5 AI-generated campaign ideas tailored to your business"
+        ]
+      }
+    ]
+  },
+  "use_cases": {
+    "industry_solutions": [
+      "Marketing for Jewelers",
+      "jewellery",
+      "jewelry",
+      "jewelers",
+      "jewellers"
+    ],
+    "target_audience": [
+      "Small and medium businesses managing their own marketing",
+      "Businesses wanting a fully or partially managed marketing service",
+      "Teams needing unified contact, email, SMS, and content management"
+    ]
+  },
+  "policies": {
+    "free_trial": {
+      "super_admin_support": "Not available during free trial",
+      "trial_expiry": "Shown in Subscription & Billing section"
+    },
+    "plan_changes": [
+      "Users can upgrade to Starter or Premium at any time",
+      "Paid users can upgrade or downgrade plans"
+    ]
+  },
+  "support": {
+    "channels": [
+      "Contact Support",
+      "Report Issue",
+      "AI Assistant (Starter and Premium plans)",
+      "Email support (Starter and Premium plans)"
+    ]
+  },
+  "metadata": {
+    "source_document": "Marketing Platform as a Service - Product Overview",
+    "documentation_generated_from": "1786516311483_marketing-platform.json",
+    "last_updated": "2026-08-21",
+    "status": "Draft - Project Status Update pending",
+    "notes": "Two images referenced in the original source document (pricing/plan visuals) were not included in this file. Attach separately if needed. Added 'campaign_details' section (2026-08-21) covering campaign type rollout status (Email functional/in-progress, SMS not yet functional) and the Regular Campaign email template spec (subject line hints + body content rules) used by the campaign agent."
+  }
+}

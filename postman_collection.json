@@ -1,0 +1,318 @@
+{
+  "info": {
+    "name": "AI Orchestrator API",
+    "description": "Postman collection for testing the FastAPI Product Orchestrator",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000/api/ai",
+      "type": "string"
+    },
+    {
+      "key": "bearerToken",
+      "value": "your_jwt_token_here",
+      "type": "string"
+    },
+    {
+      "key": "automationId",
+      "value": "",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Start Automation",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"source\": \"research\",\n  \"query\": \"Find cafes in Kathmandu\",\n  \"number_of_contacts\": 3,\n  \"goal\": \"Sell marketing automation software\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/automations",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations"]
+        },
+        "description": "Start a new automation run. Returns immediately with automation_id and status."
+      },
+      "response": []
+    },
+    {
+      "name": "Get Automation Status",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/automations/{{automationId}}",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations", "{{automationId}}"]
+        },
+        "description": "Poll the current status of an automation. Use the automation_id from the start response."
+      },
+      "response": []
+    },
+    {
+      "name": "Submit Decision - Product Review (Select)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"step\": \"product_review\",\n  \"action\": \"select\",\n  \"value\": {\n    \"product_id\": \"product_id_here\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/automations/{{automationId}}/decision",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations", "{{automationId}}", "decision"]
+        },
+        "description": "Submit a decision when automation is in WAITING_FOR_USER status. This example selects a product at the product_review step."
+      },
+      "response": []
+    },
+    {
+      "name": "Submit Decision - Product Review (Approve)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"step\": \"product_review\",\n  \"action\": \"select\",\n  \"value\": {\n    \"start_at\": \"2026-09-01T09:00:00Z\",\n    \"audience_group_concept_id\": \"group_id_here\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/automations/{{automationId}}/decision",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations", "{{automationId}}", "decision"]
+        },
+        "description": "Approve the recommended product with optional scheduling and audience group selection."
+      },
+      "response": []
+    },
+    {
+      "name": "Submit Decision - Product Review (Reject with Feedback)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"step\": \"product_review\",\n  \"action\": \"reject\",\n  \"value\": {\n    \"feedback\": \"The target audience should be business owners, not general managers.\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/automations/{{automationId}}/decision",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations", "{{automationId}}", "decision"]
+        },
+        "description": "Reject the plan with feedback for the planner to revise."
+      },
+      "response": []
+    },
+    {
+      "name": "Submit Decision - Email Review (Approve)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"step\": \"email_review\",\n  \"action\": \"select\",\n  \"value\": {}\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/automations/{{automationId}}/decision",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations", "{{automationId}}", "decision"]
+        },
+        "description": "Approve the AI-drafted email subject and body."
+      },
+      "response": []
+    },
+    {
+      "name": "Submit Decision - Email Review (Update)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"step\": \"email_review\",\n  \"action\": \"update\",\n  \"value\": {\n    \"subject\": \"Custom Subject Line\",\n    \"content\": \"Custom email body content here.\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/automations/{{automationId}}/decision",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations", "{{automationId}}", "decision"]
+        },
+        "description": "Replace the AI-drafted email with your custom version."
+      },
+      "response": []
+    },
+    {
+      "name": "Submit Decision - Schedule Review (Approve)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"step\": \"schedule_review\",\n  \"action\": \"select\",\n  \"value\": {\n    \"schedule_time\": \"2026-09-01T10:00:00Z\",\n    \"audience_group_concept_id\": \"group_id_here\"\n  }\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/automations/{{automationId}}/decision",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations", "{{automationId}}", "decision"]
+        },
+        "description": "Approve the campaign schedule with optional time and audience group override."
+      },
+      "response": []
+    },
+    {
+      "name": "Cancel Automation",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/automations/{{automationId}}/cancel",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations", "{{automationId}}", "cancel"]
+        },
+        "description": "Cancel a running automation. Best-effort - takes effect at the next pause/resume boundary."
+      },
+      "response": []
+    },
+    {
+      "name": "Retry Failed Automation",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/automations/{{automationId}}/retry",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations", "{{automationId}}", "retry"]
+        },
+        "description": "Retry a failed automation from its last checkpoint."
+      },
+      "response": []
+    },
+    {
+      "name": "Start Automation - Existing Contacts",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{bearerToken}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"source\": \"existing_contacts\",\n  \"contact_ids\": [\"contact_id_1\", \"contact_id_2\"],\n  \"goal\": \"Sell marketing automation software\"\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/automations",
+          "host": ["{{baseUrl}}"],
+          "path": ["automations"]
+        },
+        "description": "Start automation with existing contact IDs instead of research."
+      },
+      "response": []
+    }
+  ]
+}

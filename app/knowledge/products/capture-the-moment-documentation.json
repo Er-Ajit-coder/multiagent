@@ -1,0 +1,1209 @@
+{
+  "product": {
+    "name": "Capture the Moment (Capture the Memory)",
+    "document_type": "Product Documentation (UX + Functional Specification)",
+    "primary_platforms": [
+      "Mobile (iOS)",
+      "Mobile (Android)"
+    ],
+    "description": "Capture the Moment is a collaborative memory-preservation platform that enables people to capture, organize, share, and relive meaningful life moments. The product combines event-based collaboration, multimedia uploads, AI-generated storytelling, timelines, and highlight reels into a unified experience.",
+    "purpose": [
+      "Make it effortless to capture moments in real time.",
+      "Provide a structured way to organize memories beyond a single photo gallery.",
+      "Enable collaborative event participation (multiple contributors to a shared event).",
+      "Support long-term preservation and retrieval through timelines, maps, and search."
+    ],
+    "problem_statement": {
+      "context": "People capture large volumes of photos and videos, but:",
+      "problems": [
+        "Content becomes fragmented across devices and chats.",
+        "Post-event memories are hard to collect from multiple participants.",
+        "Finding specific moments later is difficult due to poor organization and search.",
+        "Most tools focus on sharing, not preservation and recall."
+      ]
+    },
+    "solution": [
+      "Event-centered collaboration for shared memory collection.",
+      "Multi-format capture (photo/video/audio/notes/files).",
+      "Organization tools (collections, filters, timelines).",
+      "Storytelling (event stories and highlight reels).",
+      "Privacy controls and secure storage to preserve moments over time."
+    ],
+    "website": "https://captureapp.boomconsole.com",
+    "industry_landing_pages": [
+      {
+        "industries": ["photography", "photographer", "photographers", "photo studio", "photo shoot", "photography studio"],
+        "url": "https://captureapp.boomconsole.com/photographer"
+      },
+      {
+        "industries": ["event space", "event spaces", "venue", "venues", "banquet hall", "event hall", "event venue"],
+        "url": "https://captureapp.boomconsole.com/event-planner"
+      }
+    ],
+    "target_audience": [
+      "Individuals, families, and friend groups",
+      "Travelers",
+      "Event hosts and wedding organizers",
+      "Students and communities",
+      "Corporate teams"
+    ],
+    "primary_goals": [
+      "Capture moments quickly with minimal friction.",
+      "Centralize event memories in one shared place.",
+      "Improve discoverability through search, filters, and structured organization.",
+      "Increase engagement through interaction (likes/comments/bookmarks) and community features.",
+      "Preserve memories for long-term access and sharing."
+    ]
+  },
+  "use_cases": {
+    "target_audience": [
+      "Individuals, families, and friend groups",
+      "Travelers",
+      "Event hosts and wedding organizers",
+      "Students and communities",
+      "Corporate teams"
+    ],
+    "industry_solutions": [
+      "photography",
+      "photographer",
+      "photographers",
+      "photo studio",
+      "event photography",
+      "event hosting",
+      "event space",
+      "event spaces",
+      "venue",
+      "venues"
+    ]
+  },
+  "product_vision": {
+    "vision_statement": "Enable people and groups to preserve meaningful moments as living, collaborative memory timelines - captured effortlessly, organized intelligently, and relived anytime.",
+    "why_users_would_use_it": [
+      "To collect all event media (from many participants) in one shared space.",
+      "To tell the story of an event, not just store images.",
+      "To find and relive moments later via timelines, maps, and search.",
+      "To connect with other participants and build community around shared experiences."
+    ],
+    "intended_experience": {
+      "type": "A capture-first, mobile-native experience that:",
+      "characteristics": [
+        "prioritizes speed and ease of creation",
+        "reduces organizational overhead",
+        "supports collaboration by default",
+        "feels familiar through modern interaction patterns (story-style highlights, feeds, bottom navigation, contextual actions)"
+      ]
+    }
+  },
+  "core_features": [
+    {
+      "name": "Authentication",
+      "description": "Email/password login and sign-up, social login (Continue with Google, Continue with Apple), and password recovery via email verification code/link."
+    },
+    {
+      "name": "Home",
+      "description": "Personalized feed of moments from joined events, story-style highlights carousel, quick access to collections, search/filtering by media type (Photos, Videos, Audio, Notes, Files), and notifications."
+    },
+    {
+      "name": "Capture",
+      "description": "Multi-format capture (photo, video, audio, note, file upload, gallery selection) with camera tools (flash, front/back switch, filters, destination-event selection), a preview/edit step (retake, add media, delete, save to device), and publishing with caption, folder selection, location tagging, and audience visibility."
+    },
+    {
+      "name": "Events",
+      "description": "Create, browse, search/explore, join, and manage events (Public/Private) with configurable visibility, upload permissions, and notifications; sharing via QR code, link, community members, or social platforms; and per-event management actions (edit, duplicate, archive, delete, share)."
+    },
+    {
+      "name": "Event Details",
+      "description": "Tabbed event hub (About, Feed, Gallery, People) with post interactions (like, comment, share, bookmark), photo tagging of participants in the Feed and Gallery, and connection-gated 1:1 messaging."
+    },
+    {
+      "name": "Collections",
+      "description": "Organize captured moments into folders and favorites (My Collections, Recent, Shared), browse moments by tagged person (similar to Google Photos' People feature), search across collections, and multi-select actions (share, download, move/copy, delete)."
+    },
+    {
+      "name": "Community",
+      "description": "Manage connection requests (incoming/outgoing, accept/decline), 1:1 and group chat with media sharing and reactions, and invite contacts via phone permissions or SMS/share."
+    },
+    {
+      "name": "Settings",
+      "description": "Manage profile, account, privacy controls, notification preferences, community settings, and help/support; logout."
+    }
+  ],
+  "campaign_details": {
+    "description": "Specification for the Regular email campaign used to reach out to prospective Capture the Moment users. Only the Regular sub-type is defined for now; A/B and Drip sub-types can be added later using this as the template.",
+    "landing_page_url": "https://captureapp.boomconsole.com/",
+    "campaign_types": {
+      "email": {
+        "status": "functional (Regular sub-type)",
+        "description": "Primary outreach channel for Capture the Moment. Regular Campaign is the first and only sub-type defined so far."
+      }
+    },
+    "email_campaign_types": [
+      {
+        "id": "regular_campaign",
+        "name": "Regular Campaign",
+        "status": "functional - current outreach template",
+        "priority": 1,
+        "description": "A single, one-off email used to introduce Capture the Moment to prospective users/organizers - especially event photographers and hosts who currently collect moments manually across scattered devices and chats.",
+        "role": "Primary outreach / first-contact email."
+      }
+    ],
+    "regular_campaign_email_template": {
+      "description": "Content specification for the Regular Campaign's email template for Capture the Moment. Generated per contact/segment from the research/planning report, so wording stays general enough to fit the whole segment while still feeling relevant - with photographers/event hosts as a strong resonating example.",
+      "generation_source": "Campaign agent output, generated from the research/planning report produced for the searched contact(s).",
+      "target_segment_examples": [
+        "Event and wedding photographers",
+        "Event hosts and organizers",
+        "Travel groups and communities",
+        "Families and friend groups planning gatherings"
+      ],
+      "subject_line": {
+        "guidance": "Short, benefit- or curiosity-led, written like a peer reaching out - not a mass-blast marketing subject. Avoid spammy phrasing (ALL CAPS, excessive '!', '$', 'Free!!!').",
+        "fallback_subject_hints": [
+          "Never chase down event photos again",
+          "A shared home for every moment you capture",
+          "Let's collab together through Capture the Moment",
+          "Stop losing photos across a dozen phones and chats",
+          "One place for your clients' whole event, start to finish",
+          "Quick idea for organizing your next shoot",
+          "Turn scattered photos into a story worth reliving",
+          "Worth a 10-minute chat about how you deliver moments?"
+        ],
+        "usage_notes": [
+          "These are fallback/hint subjects, not a fixed list - the campaign agent should generate a subject in this same style and tone from the research/planning report, using these as reference points.",
+          "The agent may add or recommend other subjects that follow the same outreach tone, as long as they stay general enough for a Regular (single-template) send.",
+          "The subject should set up, not give away, the value described in the body."
+        ]
+      },
+      "email_body": {
+        "guidance": [
+          "Base the body on the research/planning report generated for the searched contact(s).",
+          "Focus on general pain points that match what Capture the Moment delivers - broad enough to still feel relevant across the whole segment, since one template is reused for the entire campaign.",
+          "Include the site URL (https://captureapp.boomconsole.com/) and write the surrounding copy so the reader wants to click, reply, connect, or chat with us.",
+          "Show the bigger picture: how the app turns scattered, hard-to-collect moments into one organized, shareable, lasting record - not just a feature list.",
+          "Keep it short and sweet - a busy prospect should be able to read it in under 30 seconds.",
+          "Never mention a capability the app doesn't currently deliver - only reference what's listed in this document's core_features (Capture, Events, Event Details, Collections, Community, Settings)."
+        ],
+        "structure": [
+          {
+            "part": "Greeting",
+            "purpose": "Exactly \"Dear {{first_name}} {{last_name}},\" - these two tokens are filled in per-recipient by the sending platform's own audience merge, not by the campaign agent, since one email goes to a whole audience group."
+          },
+          {
+            "part": "Opening line",
+            "purpose": "Brief and human, referencing their events/shoots/gatherings in a general way pulled from the research report - no generic 'Dear Sir/Madam'."
+          },
+          {
+            "part": "Pain point",
+            "purpose": "Name a general, believable pain point the segment likely has - photos and videos scattered across devices and chats, hard to collect from every guest or contributor, difficult to find a specific moment later."
+          },
+          {
+            "part": "Bigger picture / value",
+            "purpose": "Show the outcome: every contributor adding moments to one shared event, automatically organized into collections and timelines, ready to relive or hand off as a finished gallery."
+          },
+          {
+            "part": "Call to action",
+            "purpose": "Landing page link plus a low-friction ask to reply, connect, or chat - never a hard sell."
+          },
+          {
+            "part": "Site line",
+            "purpose": "Its own paragraph, always present when {{website_url}} was provided: \"Visit our site for more details: \" followed by the {{website_url}} link - separate from the call-to-action's landing page link, which may be absent."
+          },
+          {
+            "part": "Sign-off",
+            "purpose": "Exactly \"Best Regards,\" then {{sender_title}} on the next line, then {{sender_company}} on the line after - short, no heavy corporate boilerplate."
+          }
+        ],
+        "example_hook_lines": [
+          "Imagine giving every guest at your next event a single place to drop their photos and videos - automatically organized into one shared timeline you can relive anytime.",
+          "Most photographers and hosts we talk to are still stitching together shots from a dozen phones and group chats after every event - and losing the best moments in the process."
+        ],
+        "required_elements": [
+          "site URL (https://captureapp.boomconsole.com/)",
+          "One clear, low-pressure call to action (reply / connect / chat)",
+          "At least one general pain point tied to a delivered capability (e.g., Capture, Events, Collections)",
+          "A 'bigger picture' outcome statement (organized, collaborative, lasting memory record)"
+        ],
+        "content_constraints": [
+          "Do not promise anything outside what's listed in core_features for this app.",
+          "Do not reference unrelated products or channels (e.g., SMS campaigns) - this is a Capture the Moment app outreach email.",
+          "Keep tone conversational and peer-to-peer, not corporate/salesy.",
+          "General enough to work across the whole segment - this one template is reused for the entire campaign send, not personalized line-by-line.",
+          "Never mention a specific company or contact name anywhere in subject or body except via the {{first_name}}/{{last_name}} greeting tokens (per-recipient merge, not written by the agent) - this one email is sent to an entire audience group at once.",
+          "The exact product name may only be inserted via the {{product_name}} placeholder, never typed out directly."
+        ],
+        "placeholders": [
+          "{{first_name}}",
+          "{{last_name}}",
+          "{{product_name}}",
+          "{{landing_page_url}}",
+          "{{website_url}}",
+          "{{sender_title}}",
+          "{{sender_company}}"
+        ]
+      }
+    },
+    "industry_email_variants": [
+      {
+        "industries": ["event space", "event spaces", "venue", "venues", "banquet hall", "event hall", "event venue"],
+        "email_body_additions": {
+          "guidance": [
+            "For event spaces and venues specifically, mention that they can create and manage each booking as its own event tied to a specific date, digitally - whether it's a formal meeting or a celebration.",
+            "Mention staying connected with clients through the app's group chat and community features, so coordination happens in one place instead of scattered messages.",
+            "Mention that every event's photos, videos, notes, and files are captured and organized automatically, then can be shared directly with the client as a lasting record of that date.",
+            "Structure the body as: name a specific event-space pain point (e.g. event photos/videos scattered across guest phones and chats, or no per-date record of what happened) -> explain how it disrupts their current workflow with clients -> explain concretely how Capture the Moment's Events/Community/Capture features solve it -> state the practical benefit (time saved, better client experience, organized record) -> end with a low-pressure call to action."
+          ],
+          "required_elements": [
+            "A mention of managing events by specific date, digitally",
+            "A mention of staying in touch with clients via group chat/community features",
+            "A mention of capturing (video/notes/files/photos) and sharing directly with clients"
+          ],
+          "content_constraints": [
+            "Do not use vague/generic marketing phrases (e.g. 'seamlessly', 'revolutionary', 'enhance your experience') unless the sentence explains concretely how.",
+            "Do not invent pain points, facts, or business details about the prospect - only use what's in the research/planning report or general, believable segment pain points.",
+            "Do not merely label the problem (e.g. 'documentation is a challenge') - explain how it concretely affects the event space's workflow or client relationships before presenting the solution.",
+            "Only reference capabilities relevant to the stated pain point - do not list unrelated features."
+          ]
+        }
+      }
+    ],
+    "campaign_agent": {
+      "description": "Generates the Regular Campaign's subject line and body automatically, using the research/planning report compiled for the searched contact(s).",
+      "inputs": [
+        "Research/planning report for the searched contact(s) or segment",
+        "Subject line fallback/hint list (see subject_line.fallback_subject_hints)",
+        "Email body content rules (see email_body.guidance and content_constraints)",
+        "This document's core_features list, to avoid over-promising"
+      ],
+      "output": "A single reusable Regular Campaign email template (subject + body) suited to the whole segment.",
+      "future_scope": "Additional email campaign sub-types (A/B, Drip) can be added later using this Regular Campaign spec as the template."
+    }
+  },
+  "user_journey": [
+    {
+      "step": 1,
+      "title": "App Launch",
+      "details": [
+        "User opens the app and is introduced via onboarding (if first time)."
+      ]
+    },
+    {
+      "step": 2,
+      "title": "Authentication",
+      "details": [
+        "User logs in or registers (email or social sign-in)."
+      ]
+    },
+    {
+      "step": 3,
+      "title": "Home",
+      "details": [
+        "User explores highlights and a feed of moments from joined events."
+      ]
+    },
+    {
+      "step": 4,
+      "title": "Capture Moments",
+      "details": [
+        "User captures content (photo/video/audio/note/file) and publishes to an event or folder."
+      ]
+    },
+    {
+      "step": 5,
+      "title": "Join/Create Events",
+      "details": [
+        "User creates an event or participates in existing events; collaborates by contributing moments.",
+        "User explores events (search by title/keyword) and joins via Joined / Not Joined segmented buttons."
+      ]
+    },
+    {
+      "step": 6,
+      "title": "Interact with Community",
+      "details": [
+        "User connects with participants and chats (1:1 or groups)."
+      ]
+    },
+    {
+      "step": 7,
+      "title": "Organize Collections",
+      "details": [
+        "User saves and manages moments within collections and favorites."
+      ]
+    },
+    {
+      "step": 8,
+      "title": "Long-Term Memory Preservation",
+      "details": [
+        "User revisits moments via timelines, search, and curated highlights/stories."
+      ]
+    }
+  ],
+  "information_architecture": {
+    "Application": {
+      "Authentication": [
+        "Onboarding",
+        "Login",
+        "Sign Up",
+        "Continue with Google",
+        "Continue with Apple",
+        {
+          "Forgot Password": [
+            "Enter Email",
+            "Verify Code",
+            "Reset Password"
+          ]
+        },
+        "Logout"
+      ],
+      "Home": [
+        "Highlights (Story Viewer)",
+        "Moment Feed (Like / Comment / Share / Bookmark)",
+        "Search Moments",
+        "Media Filters (Photos / Videos / Audio / Notes / Files)",
+        "Notifications",
+        "Profile Quick Actions (Settings / Community / Logout)"
+      ],
+      "Capture": [
+        "Camera (Photo / Video / Audio / Note / File / Gallery)",
+        "Preview (Edit / Retake / Add Media / Delete / Save to Device)",
+        "Publish (Caption / Folder / Location / Audience / Community Share)"
+      ],
+      "Events": {
+        "My Events": [
+          "Recently Created",
+          "Upcoming",
+          "Past"
+        ],
+        "Filters": [
+          "Public",
+          "Private"
+        ],
+        "Search & Explore": [
+          "View All Events",
+          "Search Events (Title / Keyword)",
+          "Joined",
+          "Not Joined",
+          "View Event Details",
+          "Join Event"
+        ],
+        "Create Event": [],
+        "Manage Event": [
+          "Edit",
+          "Duplicate",
+          "Archive",
+          "Delete",
+          "Share"
+        ],
+        "Share Event": [
+          "QR Code",
+          "Shareable Link",
+          "Community Members",
+          "Social Media",
+          "User Search"
+        ],
+        "Event Details": {
+          "About": [
+            "Countdown",
+            "Event Information",
+            "Schedule",
+            "Challenges",
+            "Statistics"
+          ],
+          "Feed": [
+            "Stories",
+            "Participant Posts",
+            "Create Post",
+            "Like",
+            "Comment",
+            "Share",
+            "Bookmark"
+          ],
+          "Gallery": [
+            "Browse Gallery",
+            "Filter Moments",
+            "Upload Media",
+            "Download",
+            "Share",
+            "Tag Participants",
+            "Tagged Participants",
+            "Photos & Moments by Participant",
+            "Contributed Folders by Participant"
+          ],
+          "People": [
+            "Participants",
+            "Profiles",
+            "Connect",
+            "Report",
+            "Block"
+          ]
+        }
+      },
+      "Collections": {
+        "My Collections": {
+          "Collection Folders": [],
+          "Favorites": [],
+          "People (Tagged)": [
+            "Tagged People",
+            "Moments by Person",
+            "Person Details"
+          ],
+          "Search Collections": [],
+          "Create Folder": []
+        },
+        "Recent": [],
+        "Shared": [],
+        "Collection Folder": {
+          "Content Types": [
+            "Photos",
+            "Videos",
+            "Audio",
+            "Notes",
+            "Files"
+          ],
+          "Actions": [
+            "Share",
+            "Download",
+            "Edit",
+            "Move",
+            "Copy To"
+          ]
+        }
+      },
+      "Community": {
+        "Connections": [],
+        "Requests": [
+          "Incoming",
+          "Outgoing",
+          "Accept",
+          "Decline"
+        ],
+        "Chats": [
+          "Individual Chat",
+          "Group Chat"
+        ],
+        "Invite Contacts": [
+          "Permissions",
+          "SMS/Share"
+        ]
+      },
+      "Settings": [
+        "Profile",
+        "Account",
+        "Privacy",
+        "Notifications",
+        "Community Settings",
+        "Help & Support",
+        "Logout"
+      ]
+    }
+  },
+  "sitemap": {
+    "Authentication": [
+      "Onboarding",
+      "Login",
+      "Sign Up",
+      "Forgot Password",
+      "Social Login (Google / Apple)"
+    ],
+    "main_navigation_bottom_tabs": {
+      "Home": [
+        "Highlights",
+        "Feed",
+        "Search & Filters",
+        "Notifications",
+        "Profile Menu"
+      ],
+      "Events": {
+        "My Events": [
+          "Recently Created",
+          "Upcoming",
+          "Past"
+        ],
+        "Search & Explore": [
+          "All Events",
+          "Search (Title / Keyword)",
+          "Joined",
+          "Not Joined",
+          "Event Details"
+        ],
+        "Create Event": [],
+        "Event Details": {
+          "About": [],
+          "Feed": [],
+          "Gallery": [
+            "Browse Gallery",
+            "Upload Media",
+            "Tag Participants",
+            "Tagged Participants",
+            "Photos & Moments by Participant",
+            "Contributed Folders by Participant"
+          ],
+          "People": []
+        }
+      },
+      "Capture": [
+        "Camera",
+        "Preview",
+        "Publish"
+      ],
+      "Collections": {
+        "My Collections": {
+          "Collection Folders": [],
+          "Favorites": [],
+          "People (Tagged)": [
+            "Tagged People",
+            "Moments by Person"
+          ],
+          "Search": [],
+          "Create Folder": []
+        },
+        "Recent": [],
+        "Shared": []
+      },
+      "Community": {
+        "Connections": [],
+        "Requests": [],
+        "Chats": [
+          "Individual",
+          "Group"
+        ],
+        "Invite Contacts": []
+      },
+      "Settings": [
+        "Profile",
+        "Privacy",
+        "Notifications",
+        "Help & Support",
+        "Logout"
+      ]
+    }
+  },
+  "user_flows": [
+    {
+      "id": "authentication_flow",
+      "name": "Authentication Flow",
+      "purpose": "Provide secure access via email/password or social sign-in; support account recovery.",
+      "steps": [
+        "Open App",
+        "Onboarding",
+        "Login Screen",
+        "Login / Forgot Password / Sign Up",
+        "Forgot Password -> Enter Email -> Verification Email -> Enter Verification Code -> Reset Password",
+        "Sign Up -> Create Account -> Account Created",
+        "Login Screen",
+        "Login Successful",
+        "Home Screen"
+      ],
+      "user_flow": [
+        "App Launch -> Onboarding -> Login Screen",
+        "Choose: Email + Password login, Continue with Google, Continue with Apple, Sign Up, or Forgot Password",
+        "On success -> Navigate to Home",
+        "On failure -> Show error and remain on current screen"
+      ],
+      "decision_points": [
+        "Existing user vs. new user",
+        "Forgot password path vs. normal login",
+        "Verification code validity (recovery)"
+      ],
+      "edge_cases": [
+        "Incorrect email/password",
+        "Verification code expired/invalid",
+        "Social auth canceled or fails",
+        "No internet connection"
+      ],
+      "ux_notes": [
+        "Keep onboarding short and skippable (where appropriate).",
+        "Provide clear validation and loading states.",
+        "Throttle 'Resend code' with a timer to reduce abuse."
+      ]
+    },
+    {
+      "id": "home_screen_flow",
+      "name": "Home Screen Flow",
+      "purpose": "Provide a dashboard for exploring moments, accessing key modules, and initiating capture.",
+      "steps": [
+        "User Successfully Signs In",
+        "Home Screen",
+        "Contribute to Event / Highlights (Story View) / Collections / Search & Filter / Notifications",
+        "Moment Feed",
+        "Like / Comment / Share / Bookmark",
+        "Continue Browsing",
+        "Profile Menu",
+        "Settings / Community / Logout"
+      ],
+      "user_flow": [
+        "Post-authentication -> Home",
+        "View highlights + feed",
+        "Search and filter moments",
+        "Open notifications",
+        "Open profile quick actions (Settings / Community / Logout)",
+        "Tap '+ / Capture' to create a new moment"
+      ],
+      "decision_points": [
+        "Joined events exist vs. empty state",
+        "Search results found vs. none",
+        "Media filter applied vs. not applied"
+      ],
+      "edge_cases": [
+        "Feed cannot load (network)",
+        "No joined events -> empty prompt",
+        "No highlights available"
+      ],
+      "ux_notes": [
+        "Keep highlights prominent for quick entry.",
+        "Show unread notification indicators.",
+        "Use meaningful empty states to guide the next action."
+      ]
+    },
+    {
+      "id": "capture_moments_flow",
+      "name": "Capture Moments Flow",
+      "purpose": "Enable fast creation of moments with multi-format media and publish to an event/folder (including photo tagging where supported).",
+      "steps": [
+        "Home Screen",
+        "Tap '+' Capture Button",
+        "Camera Screen",
+        "Photo / Video / Audio / Note / File / Gallery",
+        "Camera Functions (Filters, Flash, Flip Camera, Select Event)",
+        "Capture Completed",
+        "Preview Screen",
+        "Add Media / Retake / Edit / Save to Gallery / Delete / Next",
+        "Moment Details (Description / Select Folder / Add Location / Tag People / Audience & Community)",
+        "Share / Publish",
+        "Upload Success",
+        "Home Screen"
+      ],
+      "user_flow": [
+        "Home -> Tap '+ / Capture' -> Camera",
+        "Choose media type and capture/select media",
+        "Preview -> Edit/Retake/Add/Delete -> Next",
+        "Add details (caption, folder, location, audience) -> Publish",
+        "Upload success -> Return to Home and refresh feed"
+      ],
+      "decision_points": [
+        "Media captured/selected vs. none",
+        "Edit/retake vs. continue",
+        "Event selected vs. required prompt",
+        "Upload success vs. failure"
+      ],
+      "edge_cases": [
+        "Camera/microphone permission denied",
+        "Upload fails or network disconnects",
+        "Unsupported file format",
+        "Device storage full (save to device)"
+      ],
+      "ux_notes": [
+        "Minimize time-to-camera.",
+        "Provide clear upload progress and retry actions.",
+        "Make event selection and folder selection lightweight."
+      ]
+    },
+    {
+      "id": "events_flow",
+      "name": "Events Flow",
+      "purpose": "Create, manage, discover, and participate in events; centralize collaborative memory collection.",
+      "steps": [
+        "Tap Events Icon",
+        "Events Screen",
+        "Search & Explore / My Events / Create Event / Event Details",
+        "View All Events -> Search by Title/Keyword -> Joined/Not Joined Toggle -> Select Event -> Open Event Details -> Already Joined? -> View Event Details or Join Event",
+        "Recently/Upcoming/Past -> Public/Private Filter",
+        "Enter Event Info -> Public or Private? -> Configure Permissions -> Notification Settings -> Save Draft or Publish Event -> Manage Event",
+        "Manage Event: Edit / Duplicate / Archive / Delete / Share Event",
+        "Share Event: QR Code / Share Link / Community Members / Social Media / Search Users -> User Found? -> Send Invite or No Results",
+        "View Event Information -> Contribute Media"
+      ],
+      "user_flow": [
+        "Open Events tab -> Browse My Events",
+        "Create Event (enter details -> configure permissions -> publish or save draft)",
+        "Open Event Details -> contribute moments / interact",
+        "Manage event via overflow (edit/duplicate/archive/delete/share)"
+      ],
+      "decision_points": [
+        "Public vs. Private event",
+        "Publish now vs. save draft",
+        "Share method selection"
+      ],
+      "edge_cases": [
+        "Missing required fields on publish",
+        "Schedule notification time invalid",
+        "Network failure during creation/update",
+        "Permission restrictions for management actions"
+      ],
+      "ux_notes": [
+        "Keep event cards scannable (title/date/location/cover).",
+        "Provide clear status for archived events.",
+        "Ensure create/edit flows maintain data integrity on interruptions."
+      ]
+    },
+    {
+      "id": "event_details_flow",
+      "name": "Event Details Flow",
+      "purpose": "Provide a single hub to view event context and interact with event content and participants (including photo tagging in Feed).",
+      "steps": [
+        "Select Event",
+        "Event Details Screen",
+        "About Tab / Event Feed / Event Gallery / People Tab",
+        "About: Event Countdown, Event Information, Schedule, Challenges, Statistics",
+        "Feed: View Stories, Organizer Stories, Participant Posts, Create Post, Like, Comment, Share, Bookmark",
+        "Gallery: Browse Gallery, Filter Moments, Camera Upload, Download Media, Share Media, Tag Participants, View Tagged Participants, Select Participant, View All Photos of Selected Participant",
+        "People: View Participants, Open Profile, Send Connection, Report / Block, Share Profile",
+        "Connection Accepted? -> Enable Chat or Pending Request",
+        "Remove Connection / Block User"
+      ],
+      "user_flow": [
+        "Events -> Select event -> Event Details",
+        "Switch tabs (About / Feed / Gallery / People)",
+        "In Feed: create moments and interact with content (like/comment/share/bookmark)",
+        "In Gallery: browse event media, upload photos/videos, tag participants in photos, view tagged participants, select a tagged participant to view all photos/moments they appear in and all folders they've contributed to within the event, download or share media",
+        "View participants -> Open profile -> Connect / Report / Block",
+        "If connected -> Enable direct messaging"
+      ],
+      "decision_points": [
+        "Selected tab (About / Feed / Gallery / People)",
+        "Create a new moment vs. browse existing moments",
+        "Upload media vs. browse gallery",
+        "Tag participants vs. skip tagging",
+        "Tagged participant selected vs. no tagged participants",
+        "Connection request accepted vs. pending"
+      ],
+      "edge_cases": [
+        "Empty participant list",
+        "Empty gallery/feed",
+        "No tagged participants in a photo",
+        "Selected participant has no tagged photos or contributed folders",
+        "User blocked / profile unavailable",
+        "Messaging unavailable until connection accepted",
+        "Media upload or tagging fails"
+      ],
+      "ux_notes": [
+        "Use consistent tab behavior and loading states.",
+        "Place moderation actions behind an overflow menu to reduce mis-taps.",
+        "Make contribution entry points visible in both Feed and Gallery.",
+        "Display tagged participants as tappable overlays or chips on photos.",
+        "Selecting a tagged participant should open a dedicated view showing all photos and moments in which they are tagged, along with the folders they have contributed to within the event, providing a Google Photos-style browsing experience combined with contributor-based organization."
+      ]
+    },
+    {
+      "id": "collections_flow",
+      "name": "Collections Flow",
+      "purpose": "Organize and manage captured moments for retrieval, sharing, and long-term preservation (including browsing by tagged people).",
+      "steps": [
+        "Tap Collections Icon",
+        "Collections Screen",
+        "My Collections / Recent / Shared",
+        "Collection Folders / Favorites / People (Tagged) / Search Collection",
+        "Create Folder / Favorites / People (Tagged) / Open Folder",
+        "Tagged People List -> Select Tagged Person -> View All Tagged Memories",
+        "Browse Moments -> View All Tagged Memories",
+        "Share / Download / Edit / Move-Copy"
+      ],
+      "user_flow": [
+        "Open Collections tab",
+        "Browse tabs (My Collections / Recent / Shared)",
+        "Search collections",
+        "Open My Collections - browse folders, view Favorites, open People (Tagged) to view tagged people, select a tagged person to view all associated moments",
+        "Open folder -> Browse moments -> Manage moments (share/download/edit/move/copy)",
+        "Favorite/unfavorite folders"
+      ],
+      "decision_points": [
+        "Tab selection (My Collections / Recent / Shared)",
+        "Folder vs. People (Tagged) selection",
+        "Search result found vs. none",
+        "Tagged person selected vs. no tagged people available",
+        "Single-select vs. multi-select actions"
+      ],
+      "edge_cases": [
+        "No collection folders",
+        "Empty folders",
+        "No tagged people available",
+        "Tagged person has no associated moments",
+        "Search returns no results",
+        "Download failures (network/storage)",
+        "Permission limitations for shared content"
+      ],
+      "ux_notes": [
+        "Prefer moments-first browsing to reduce deep folder navigation.",
+        "Support multi-select for bulk actions.",
+        "People (Tagged) provides a Google Photos-style view, allowing users to browse all moments associated with a selected tagged person.",
+        "Tagged people should be accessible only within My Collections to keep the navigation organized.",
+        "Display tagged people using profile thumbnails for quick visual recognition."
+      ]
+    },
+    {
+      "id": "community_flow",
+      "name": "Community Flow",
+      "purpose": "Support networking, connection management, and communication (1:1 and groups).",
+      "steps": [
+        "Open Community Tab",
+        "Connections / Individual Chat / Group Chat / Requests",
+        "Open Profile, Search Members, View Connections",
+        "Send Messages, Share Media, Reply/React",
+        "Create New Group, Select Members, Group Messaging",
+        "Incoming Requests, Outgoing Requests, Accept / Decline",
+        "Chat Management -> New Chat / New Group Chat / Chat Shortcuts / Archive-Pin",
+        "Invite Contacts -> Phone Contact List -> Send App Invitation"
+      ],
+      "user_flow": [
+        "Open Community tab -> view Connections / Chats / Groups",
+        "Manage requests (incoming/outgoing)",
+        "Start individual chat with a connection",
+        "Create group chat (select members -> name group -> create)",
+        "Invite contacts (grant permission -> choose contacts -> send invite)"
+      ],
+      "decision_points": [
+        "Connected vs. not connected (chat availability)",
+        "Incoming request handling (accept/decline)",
+        "Contact permission granted vs. denied"
+      ],
+      "edge_cases": [
+        "No connections",
+        "Permission denied for contacts",
+        "Invitation send fails (network)",
+        "Group size limit reached (if applicable)"
+      ],
+      "ux_notes": [
+        "Surface request status clearly (Connect / Pending / Connected).",
+        "Provide empty states that drive meaningful next steps (invite, connect, join events)."
+      ]
+    },
+    {
+      "id": "rsvp_flow",
+      "name": "RSVP Flow",
+      "purpose": "Triggered only when a user opens a shared event invitation (via a shareable link or QR code); allows the recipient to accept or decline before joining the event.",
+      "steps": [
+        "Open Shared Event Link / QR",
+        "View Event Invitation",
+        "RSVP Invitation",
+        "Accept Invitation / Decline Invitation",
+        "Accept -> Already Logged In? -> Yes: Join Event | No: Continue with Google/Apple -> Authentication -> Join Event",
+        "Decline -> Enter Decline Reason -> Submit Response -> Invitation Declined",
+        "Open Event Details"
+      ],
+      "user_flow": [
+        "Open shared event invitation (Link / QR Code)",
+        "View event invitation details",
+        "Choose Accept Invitation or Decline Invitation",
+        "If Decline: optionally provide a reason for declining, submit response",
+        "If Accept: Continue with Google or Apple, authenticate (if not already signed in), join the event automatically, redirect to the Event Details screen"
+      ],
+      "decision_points": [
+        "Invitation accepted vs. declined",
+        "Authenticated vs. unauthenticated user",
+        "Continue with Google vs. Continue with Apple",
+        "Decline reason provided vs. skipped"
+      ],
+      "edge_cases": [
+        "Invitation link expired",
+        "Event has reached maximum capacity",
+        "Event has been deleted or cancelled",
+        "User has already joined the event",
+        "Invalid or broken invitation link",
+        "Authentication cancelled or failed"
+      ],
+      "ux_notes": [
+        "Display the event name, date, time, organizer, and cover image before asking for an RSVP.",
+        "Allow users to decline without making the reason mandatory.",
+        "After a successful RSVP, automatically redirect the user to the joined event.",
+        "If the user is already signed in, skip authentication and join the event immediately.",
+        "Clearly indicate whether the invitation has been accepted or declined after submission."
+      ]
+    }
+  ],
+  "functional_requirements": {
+    "authentication": [
+      "Support onboarding -> login -> home routing.",
+      "Support email/password login and social login (Google/Apple).",
+      "Provide password recovery via email verification code/link.",
+      "Display validation, error, and loading states."
+    ],
+    "capture_and_media": [
+      "Allow capturing and uploading multi-format media.",
+      "Provide preview/edit step before publishing.",
+      "Support attaching multiple media to a single moment.",
+      "Support photo tagging while uploading or editing a moment (where supported): tag people in photos and moments, display tagged users on photos, view tagged users, open a tagged user's profile from a tag.",
+      "Support saving photos/videos to device (where applicable)."
+    ],
+    "events": [
+      "Create/edit events with required metadata (title, date/time, location).",
+      "Support visibility (public/private) and permissions for uploads.",
+      "Support event sharing via QR/link/community/social.",
+      "Provide event details hub with tabbed content.",
+      "Support post interactions (like/comment/share/bookmark)."
+    ],
+    "collections": [
+      "Allow users to create/manage folders and favorites.",
+      "Support browsing by content type.",
+      "Support browsing moments by tagged person (similar to Google Photos' People feature).",
+      "Provide search across collections (and moments where supported).",
+      "Support sharing and downloads; support move/copy actions."
+    ],
+    "community_and_messaging": [
+      "Manage connection requests (incoming/outgoing).",
+      "Enable 1:1 chat between accepted connections.",
+      "Enable group chat creation and management (permission-based).",
+      "Enable contact invitations with explicit permission handling."
+    ],
+    "notifications": [
+      "Display a notifications list and detail view.",
+      "Support event notifications configuration (default/custom, schedule/send now)."
+    ],
+    "search_and_filters": [
+      "Provide search on moments (keywords/topics).",
+      "Provide media-type filters and clear 'no results' state."
+    ],
+    "permissions_and_privacy": [
+      "Request permissions contextually (camera/mic/photos/location/contacts).",
+      "Respect privacy controls (public/private visibility and event access)."
+    ]
+  },
+  "non_functional_requirements": [
+    {
+      "category": "Performance",
+      "requirement": "Fast launch and low-latency feed and media browsing; efficient media upload."
+    },
+    {
+      "category": "Security",
+      "requirement": "Secure authentication flows and data transport."
+    },
+    {
+      "category": "Privacy",
+      "requirement": "Clear privacy controls; restricted access for private events; safe handling of shared content."
+    },
+    {
+      "category": "Accessibility",
+      "requirement": "Support readable typography, adequate contrast, and accessible touch targets."
+    },
+    {
+      "category": "Offline Handling",
+      "requirement": "Define behavior for capture and upload when offline (queue + sync when online)."
+    },
+    {
+      "category": "Scalability",
+      "requirement": "Support increasing media volume, events, and concurrent users."
+    },
+    {
+      "category": "Reliability",
+      "requirement": "Robust retry for uploads and network requests; prevent data loss."
+    },
+    {
+      "category": "Compatibility",
+      "requirement": "Support common modern iOS/Android versions and device form factors."
+    }
+  ],
+  "edge_cases_global": [
+    "No internet connection (feed, upload, chat, event actions)",
+    "Empty states: no events, no highlights, empty collections, no notifications",
+    "Permission denied: camera, microphone, photos, location, contacts",
+    "Upload failed / interrupted",
+    "Search returns no results",
+    "Expired/invalid verification code",
+    "Chat invitation/invite failure",
+    "Device storage full"
+  ],
+  "design_principles": [
+    "Capture-first experience: prioritize time-to-capture and reduce steps.",
+    "Minimal user effort: progressive disclosure and smart defaults.",
+    "Fast navigation: predictable information architecture and clear entry points.",
+    "Consistent interaction patterns: shared components and behaviors across modules.",
+    "Accessibility: inclusive design for diverse abilities and contexts.",
+    "Clear visual hierarchy: content-first layouts, scannable lists, and meaningful empty states."
+  ],
+  "appendices": {
+    "competitor_analysis": [
+      {
+        "competitor": "POV",
+        "primary_purpose": "Collaborative event photo sharing",
+        "strengths": [
+          "QR code invitations",
+          "Shared albums",
+          "Easy guest photo uploads",
+          "Simple and intuitive interface"
+        ],
+        "limitations": [
+          "No AI-generated stories",
+          "Limited photo organization",
+          "No event timeline"
+        ],
+        "opportunity": [
+          "AI-generated event stories",
+          "Interactive event timeline",
+          "Memory Map",
+          "Time Capsule feature"
+        ]
+      },
+      {
+        "competitor": "Journey",
+        "primary_purpose": "Personal journaling and memory keeping",
+        "strengths": [
+          "Rich diary experience",
+          "Mood tracking",
+          "Personal timeline"
+        ],
+        "limitations": [
+          "Limited collaboration",
+          "Weak support for event-based memories"
+        ],
+        "opportunity": [
+          "Shared journals",
+          "Collaborative event timelines",
+          "AI-generated summaries"
+        ]
+      },
+      {
+        "competitor": "Eventbrite",
+        "primary_purpose": "Event management and ticketing",
+        "strengths": [
+          "Event registration",
+          "Invitations",
+          "Ticketing system"
+        ],
+        "limitations": [
+          "Does not preserve event memories",
+          "No collaborative media sharing"
+        ],
+        "opportunity": [
+          "Event recap after completion",
+          "Shared event albums",
+          "Collaborative memory collection"
+        ]
+      },
+      {
+        "competitor": "PostMemories",
+        "primary_purpose": "Digital memory archive",
+        "strengths": [
+          "Organized memory storage",
+          "Family-oriented platform"
+        ],
+        "limitations": [
+          "Limited collaboration features"
+        ],
+        "opportunity": [
+          "AI-powered memory organization",
+          "Automatic storytelling",
+          "Event collaboration"
+        ]
+      },
+      {
+        "competitor": "Meetup",
+        "primary_purpose": "Community event discovery",
+        "strengths": [
+          "Community discovery",
+          "Group event organization"
+        ],
+        "limitations": [
+          "No event memory archive",
+          "No post-event engagement"
+        ],
+        "opportunity": [
+          "AI-generated event highlight reels",
+          "Shared event galleries",
+          "Collaborative memory preservation"
+        ]
+      },
+      {
+        "competitor": "Once",
+        "primary_purpose": "Private photo sharing",
+        "strengths": [
+          "Secure photo sharing",
+          "Clean and simple interface"
+        ],
+        "limitations": [
+          "No AI capabilities",
+          "Basic search functionality"
+        ],
+        "opportunity": [
+          "Smart AI-powered search",
+          "AI-generated event highlights",
+          "Automatic memory organization"
+        ]
+      }
+    ],
+    "design_system_references": {
+      "icon_libraries": [
+        "https://lucide.dev",
+        "https://fonts.google.com/icons",
+        "https://phosphoricons.com",
+        "https://ionic.io/ionicons",
+        "https://heroicons.com"
+      ],
+      "photo_references": [
+        "https://unsplash.com/"
+      ],
+      "style_guide_notes": "Referenced existing attachments (image.png, DESIGN (1).md) in the original source document; not included in this data file."
+    },
+    "minutes_of_meeting": [
+      {
+        "date": "7/10/2026",
+        "attendees": "Product, UI/UX, Development Team",
+        "decisions": [
+          "Design and implement the RSVP page flow.",
+          "Implement Google/Apple authentication in the Accept flow.",
+          "Launch camera immediately after successful RSVP.",
+          "Enable event selection for users with multiple events.",
+          "Add Highlights section.",
+          "Build capture and upload flow for media.",
+          "Implement contact import for sharing.",
+          "Add Public/Private event filters.",
+          "Remove Rewards feature from the product.",
+          "Add calendar event indicators (dot markers) for event dates."
+        ]
+      },
+      {
+        "date": "7/14/2026",
+        "attendees": "Product, UI/UX, Development Team",
+        "decisions": [
+          "Redesign the Collection flow with a Moments-first experience.",
+          "Enable multi-select for moments with Download, Delete, and Share actions.",
+          "Redesign the Capture -> Folder Selection flow to improve usability.",
+          "Add Continue with Apple authentication to the RSVP flow.",
+          "Remove the bottom navigation from the Camera screen.",
+          "Add quick media selection options in the Camera screen for Photo, Video, Audio, Notes, and Files."
+        ]
+      },
+      {
+        "date": "7/20/2026",
+        "attendees": "Product, UI/UX, Development Team",
+        "discussion_points": [
+          {
+            "topic": "Auto Tagging of People",
+            "notes": [
+              "Introduce an Auto Tagging feature to identify people appearing in event moments.",
+              "Tagged people will be automatically grouped for easier browsing and organization."
+            ]
+          },
+          {
+            "topic": "Collection - People Section",
+            "notes": [
+              "Add a dedicated People section within the Collections module.",
+              "Display profile pictures of all people detected/tagged in the user's moments.",
+              "Selecting a person will display all moments associated with that individual, similar to Google Photos' People feature."
+            ]
+          },
+          {
+            "topic": "Event Participants Collection",
+            "notes": [
+              "Create a separate section in Collections for people who have joined an event.",
+              "Display participant profile pictures for quick access to their contributed moments."
+            ]
+          },
+          {
+            "topic": "Events Screen Improvements",
+            "notes": [
+              "Update the My Events tab to improve event organization.",
+              "Organize events into: Upcoming Events, Past Events.",
+              "Provide filters for: Public Events, Private Events.",
+              "The browsing experience should be similar to Meetup.",
+              "Add search and explore section for all the screens."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "metadata": {
+    "source_document": "Capture the moment Documentation",
+    "status": "Draft",
+    "last_updated": "2026-08-21",
+    "notes": "Added 'campaign_details' section (2026-08-21) with a Regular email campaign spec (subject line hints + body content rules, landing page https://captureapp.boomconsole.com/) for the campaign agent."
+  }
+}

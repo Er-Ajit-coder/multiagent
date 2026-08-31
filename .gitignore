@@ -1,0 +1,44 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+*.egg-info/
+build/
+dist/
+data/
+research_report/
+logs/
+
+# LangGraph CLI dev server local state
+.langgraph_api/
+
+# Rotating app log file (see app/logging_config.py)
+logs/
+
+# Generated/reused campaign templates (runtime artifacts, not source)
+app/templates/email/*.json
+!app/templates/email/.gitkeep
+templates/
+
+# Persisted contact research (runtime artifacts, not source)
+app/data/contacts/*.json
+!app/data/contacts/.gitkeep
+
+Workflow.md
+api.md
+ARCHITECTURE.md
+about_agent.md
+
+# Company/sender profile (SMTP credentials) — real file is user-provided;
+# app/knowledge/company/profile.example.json is the committed template.
+app/knowledge/company/profile.json
+
+# Secrets / credentials — defense-in-depth beyond .env (never commit real keys)
+*.pem
+*.key
+*credentials*.json
+*serviceaccount*.json
+id_rsa
+id_ed25519

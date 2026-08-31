@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "campaign_orchestrator": "./app/domains/campaign/graph.py:graph",
+    "article_orchestrator": "./app/domains/article/graph.py:article_graph"
+  },
+  "env": ".env"
+}

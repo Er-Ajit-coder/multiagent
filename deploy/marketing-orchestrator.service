@@ -1,0 +1,45 @@
+# systemd unit for the AI Orchestrator API (app/api/server.py).
+#
+# Install:
+#   sudo cp deploy/marketing-orchestrator.service /etc/systemd/system/
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now marketing-orchestrator
+#
+# Logs: journalctl -u marketing-orchestrator -f
+#
+# Deliberately a single uvicorn process, no --reload, no --workers>1:
+# automations_store.py and the LangGraph SqliteSaver both use a plain
+# sqlite3 file with a single in-process lock — multiple worker processes
+# would each open their own connection and fight over the same file instead
+# of coordinating, and there's no cross-process registry of "which worker
+# already has this automation_id's background thread running." One process
+# is enough: FastAPI/uvicorn are async, and each automation's actual graph
+# work already runs in its own background thread (see server.py's
+# `_run_in_background`), so a single process handles concurrent requests
+# fine without blocking on any one automation's research/LLM calls.
+#
+# Replace every <...> placeholder below for your actual server before
+# installing.
+
+[Unit]
+Description=Marketing AI Orchestrator API
+After=network.target
+
+[Service]
+Type=simple
+User=<deploy-user>
+Group=<deploy-user>
+WorkingDirectory=<repo-path>/multiagent-product-orchestrator
+EnvironmentFile=<repo-path>/multiagent-product-orchestrator/.env
+ExecStart=<repo-path>/multiagent-product-orchestrator/.venv/bin/uvicorn app.api.server:app --host 127.0.0.1 --port 8000 --proxy-headers
+Restart=always
+RestartSec=5
+
+# Hardening (safe defaults for a service that only needs its own repo dir,
+# the sqlite files under app/data/, and outbound network access).
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target
